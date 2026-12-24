@@ -1,0 +1,51 @@
+# Java / Spring Boot
+target/
+build/
+.gradle/
+out/
+!**/src/**/build/
+!**/src/**/target/
+!**/src/**/out/
+!**/gradle/wrapper/gradle-wrapper.jar
+!**/.mvn/wrapper/maven-wrapper.jar
+*.class
+application-local.*
+application-secret*
+
+# Node / TypeScript
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.next/
+.vite/
+.angular/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+
+# Docker / PostgreSQL
+docker-compose.override.yml
+compose.override.yml
+postgres-data/
+pgdata/
+.docker-data/
+*.dump
+*.sql.gz
+backups/
+
+# IDE, logs, OS
+.idea/
+*.iml
+.vscode/
+*.log
+logs/
+.DS_Store
+Thumbs.db
